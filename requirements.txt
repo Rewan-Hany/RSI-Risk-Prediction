@@ -1,0 +1,5 @@
+# Requirements for RSI Model Deployment
+Flask
+scikit-learn
+pandas
+joblib
